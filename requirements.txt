@@ -4,3 +4,5 @@ openai
 pydantic
 python-multipart
 python-dotenv
+motor
+
